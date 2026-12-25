@@ -1,24 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-labelledby="title desc">
-  <title id="title">Backend engineering</title>
-  <desc id="desc">A stylized diagram of an API connected to services, data and events.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-labelledby="title desc">
+  <title id="title">System design</title>
+  <desc id="desc">A client sends requests through a load balancer to backend services connected to a Redis cache, MySQL database and Kafka event stream.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b172c"/><stop offset="1" stop-color="#12335a"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#80b8ff" stroke-opacity=".09"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091529"/><stop offset="1" stop-color="#12345b"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8fc4ff" stroke-opacity=".08"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#68c9ff"/></marker>
   </defs>
-  <rect width="800" height="180" rx="14" fill="url(#bg)"/>
-  <rect width="800" height="180" rx="14" fill="url(#grid)"/>
-  <text x="32" y="73" fill="#f0f6ff" font-family="Arial, sans-serif" font-size="30" font-weight="700">Backend Engineering</text>
-  <text x="33" y="105" fill="#9cc9ff" font-family="Arial, sans-serif" font-size="16">Java · APIs · Distributed Systems</text>
-  <g stroke="#60baff" stroke-width="2" fill="none" stroke-linejoin="round">
-    <path d="M466 90H507 M595 90H619V51H648 M619 90V129H648"/>
+  <rect width="800" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="800" height="230" rx="14" fill="url(#grid)"/>
+  <text x="28" y="34" fill="#eff6ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">System Design</text>
+  <text x="204" y="33" fill="#98c6f5" font-family="Arial,sans-serif" font-size="13">High-level architecture</text>
+  <g fill="none" stroke="#68c9ff" stroke-width="2" marker-end="url(#arrow)" stroke-linejoin="round">
+    <path d="M123 132H156"/>
+    <path d="M282 132H318"/>
+    <path d="M468 132H516V77H558"/>
+    <path d="M468 132H558"/>
+    <path d="M516 132V187H558"/>
   </g>
-  <g fill="#102b49" stroke="#55adff" stroke-width="1.5">
-    <rect x="408" y="70" width="58" height="40" rx="8"/>
-    <rect x="507" y="70" width="88" height="40" rx="8"/>
-    <rect x="648" y="33" width="104" height="36" rx="8"/>
-    <rect x="648" y="111" width="104" height="36" rx="8"/>
+  <g fill="#102a48" stroke="#58aeef" stroke-width="1.5">
+    <rect x="26" y="108" width="97" height="48" rx="9"/>
+    <rect x="156" y="108" width="126" height="48" rx="9"/>
+    <rect x="318" y="102" width="150" height="60" rx="9"/>
+    <rect x="558" y="57" width="215" height="40" rx="8"/>
+    <rect x="558" y="112" width="215" height="40" rx="8"/>
+    <rect x="558" y="167" width="215" height="40" rx="8"/>
   </g>
-  <g fill="#e2f1ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600">
-    <text x="437" y="95">API</text><text x="551" y="95">Services</text><text x="700" y="56">Data</text><text x="700" y="134">Events</text>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#e8f3ff" text-anchor="middle">
+    <text x="74" y="137">Client</text>
+    <text x="219" y="129">Load</text><text x="219" y="146">Balancer</text>
+    <text x="393" y="127">Backend</text><text x="393" y="146">Services</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#e8f3ff">
+    <text x="574" y="82">Cache</text><text x="756" y="82" text-anchor="end" fill="#86d8ff">Redis</text>
+    <text x="574" y="137">Database</text><text x="756" y="137" text-anchor="end" fill="#86d8ff">MySQL</text>
+    <text x="574" y="192">Event stream</text><text x="756" y="192" text-anchor="end" fill="#86d8ff">Kafka</text>
   </g>
 </svg>
