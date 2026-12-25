@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/backend-banner.svg" width="800" alt="System design diagram showing a client, load balancer, backend services, Redis, MySQL and Kafka" />
+  <img src="./assets/backend-banner.svg" width="800" alt="Ride booking architecture showing rider and driver views, booking API, socket service, Redis GEO and MySQL with REST and gRPC flows" />
 </p>
 
 ---
