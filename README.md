@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/backend-banner.svg" width="800" alt="Backend engineering diagram connecting APIs, services, data and events" />
+  <img src="./assets/backend-banner.svg" width="800" alt="System design diagram showing a client, load balancer, backend services, Redis, MySQL and Kafka" />
 </p>
 
 ---
