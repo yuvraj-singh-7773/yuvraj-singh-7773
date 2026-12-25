@@ -15,6 +15,10 @@
   <a href="https://leetcode.com/u/BTH3MrksF3/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
+<p align="center">
+  <img src="./assets/backend-banner.svg" width="800" alt="Backend engineering diagram connecting APIs, services, data and events" />
+</p>
+
 ---
 
 ## Featured Projects
