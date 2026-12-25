@@ -1,8 +1,12 @@
 <h1 align="center">Yuvraj Singh Rathore</h1>
+
+<p align="center">
+  <img src="./assets/backend-avatar.jpg" width="120" height="120" alt="Abstract blue cubes and circuit design" />
+</p>
 <h3 align="center">Computer Science Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=3500&amp;color=2671E5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Java%20Backend%20Developer%3B900%2B%20DSA%20Problems%20Solved%3BHigh-Level%20System%20Design%20(HLD)" alt="Java Backend Developer | 900+ DSA Problems Solved | High-Level System Design (HLD)" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=6500&amp;pause=3500&amp;color=2671E5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Java%20Backend%20Developer%3B900%2B%20DSA%20Problems%20Solved%3BHigh-Level%20System%20Design%20(HLD)" alt="Java Backend Developer | 900+ DSA Problems Solved | High-Level System Design (HLD)" />
 </p>
 
 <p align="center">
