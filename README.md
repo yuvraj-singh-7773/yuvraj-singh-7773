@@ -2,7 +2,7 @@
 <h3 align="center">Computer Science Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1800&amp;color=2671E5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Java%20Backend%20Developer%3B900%2B%20DSA%20Problems%20Solved%3BHigh-Level%20System%20Design%20(HLD)" alt="Java Backend Developer | 900+ DSA Problems Solved | High-Level System Design (HLD)" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=3500&amp;color=2671E5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Java%20Backend%20Developer%3B900%2B%20DSA%20Problems%20Solved%3BHigh-Level%20System%20Design%20(HLD)" alt="Java Backend Developer | 900+ DSA Problems Solved | High-Level System Design (HLD)" />
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 | --- | --- |
 | [Ride Booking System](https://github.com/yuvraj-singh-7773/ride-booking-system) | Real-time ride dispatch with Spring Boot, Redis GEO, gRPC and WebSockets. Includes an interactive console for requesting and accepting rides. |
 | [Saga Sharded Wallet](https://github.com/yuvraj-singh-7773/saga-shard-wallet) | Wallet transfers with persisted saga steps, compensation on failure and MySQL sharding through Apache ShardingSphere. |
+| [Airbnb Booking Backend](https://github.com/yuvraj-singh-7773/Airbnb-Spring) | Spring Boot booking service with Redis locks, MySQL persistence and a durable outbox for saga events. |
 | [Reactive Quora](https://github.com/yuvraj-singh-7773/reactive-quora) | Reactive Q&A APIs with Spring WebFlux, MongoDB and Elasticsearch, plus Kafka events for view counts. |
 
 ## About Me
