@@ -1,8 +1,8 @@
-<h1 align="center">Hi there, I'm Yuvraj Singh Rathore 👋</h1>
-<h3 align="center">Backend Developer | Cloud Enthusiast | Competitive Programmer</h3>
+<h1 align="center">Yuvraj Singh Rathore</h1>
+<h3 align="center">Java Backend Developer | Computer Science Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2671E5&center=true&vCenter=true&width=435&lines=Building+Scalable+Backends;Mastering+Cloud+%26+DevOps;Conquering+DSA+Problems" alt="Typing SVG" />
+  Building distributed systems with Spring Boot, Kafka, Redis and gRPC
 </p>
 
 <p align="center">
@@ -12,23 +12,28 @@
 
 ---
 
-### 🙋‍♂️ About Me
+## Featured Projects
 
-I'm a Computer Science student building scalable backend systems and diving deep into competitive programming.
+| Project | Engineering highlights |
+| --- | --- |
+| [Ride Booking System](https://github.com/yuvraj-singh-7773/ride-booking-system) | Real-time ride dispatch with Spring Boot, Redis GEO, gRPC and WebSockets. Includes an interactive console for requesting and accepting rides. |
+| [Saga Sharded Wallet](https://github.com/yuvraj-singh-7773/saga-shard-wallet) | Wallet transfers with persisted saga steps, compensation on failure and MySQL sharding through Apache ShardingSphere. |
+| [Reactive Quora](https://github.com/yuvraj-singh-7773/reactive-quora) | Reactive Q&A APIs with Spring WebFlux, MongoDB and Elasticsearch, plus Kafka events for view counts. |
 
-* 🔭 Currently building event-driven microservices with **Java**, **Spring Boot**, **Kafka**, and **Elasticsearch**.
-* ☁️ Expanding my expertise in **Cloud Architecture** and **DevOps** practices for scalable, production-ready deployments.
-* ⚡ Fun fact: I've conquered over **650+ DSA problems** across LeetCode, GFG, and Codeforces.
-* 💼 Actively preparing for SDE roles.
+## About Me
 
----
+I'm a Computer Science student focused on backend engineering. I enjoy designing APIs, exploring distributed systems and working through tradeoffs in data storage and service communication.
 
-### 🛠 Tech Stack
+- **Current focus** — Event-driven services, cloud architecture and DevOps.
+- **Problem solving** — 650+ DSA problems across LeetCode, GFG and Codeforces.
+- **Open to** — Software engineering internships and backend SDE roles.
 
-**Languages & Backend**
-<br>
+## Tech Stack
+
+**Backend and data**
+
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=flat&logo=springboot&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-%23231F20.svg?style=flat&logo=apachekafka&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/ElasticSearch-%230377CC.svg?style=flat&logo=elasticsearch&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-%23CC0200.svg?style=flat&logo=redgate&logoColor=white)
 
-**Cloud & DevOps**
-<br>
+**Cloud and DevOps**
+
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
