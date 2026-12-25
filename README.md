@@ -1,5 +1,9 @@
 <h1 align="center">Yuvraj Singh Rathore</h1>
-<h3 align="center">Java Backend Developer | Computer Science Student</h3>
+<h3 align="center">Computer Science Student</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1800&amp;color=2671E5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Java%20Backend%20Developer%3B900%2B%20DSA%20Problems%20Solved%3BHigh-Level%20System%20Design%20(HLD)" alt="Java Backend Developer | 900+ DSA Problems Solved | High-Level System Design (HLD)" />
+</p>
 
 <p align="center">
   Building distributed systems with Spring Boot, Kafka, Redis and gRPC
@@ -24,8 +28,8 @@
 
 I'm a Computer Science student focused on backend engineering. I enjoy designing APIs, exploring distributed systems and working through tradeoffs in data storage and service communication.
 
-- **Current focus** — Event-driven services, cloud architecture and DevOps.
-- **Problem solving** — 650+ DSA problems across LeetCode, GFG and Codeforces.
+- **System design** — Studied high-level design (HLD), including service architecture and data storage tradeoffs.
+- **Problem solving** — 900+ DSA problems across LeetCode, GFG and Codeforces.
 - **Open to** — Software engineering internships and backend SDE roles.
 
 ## Tech Stack
