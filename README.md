@@ -1,8 +1,5 @@
 <h1 align="center">Yuvraj Singh Rathore</h1>
 
-<p align="center">
-  <img src="./assets/backend-avatar.jpg" width="120" height="120" alt="Abstract blue cubes and circuit design" />
-</p>
 <h3 align="center">Computer Science Student</h3>
 
 <p align="center">
