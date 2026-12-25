@@ -1,38 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-labelledby="title desc">
-  <title id="title">System design</title>
-  <desc id="desc">A client sends requests through a load balancer to backend services connected to a Redis cache, MySQL database and Kafka event stream.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365" role="img" aria-labelledby="title desc">
+  <title id="title">Ride booking system architecture</title>
+  <desc id="desc">The rider uses REST to request a ride. The booking API searches Redis GEO and persists records in MySQL. It notifies the socket service over gRPC. The socket service delivers notifications over WebSocket and relays driver acceptance to the API over gRPC.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091529"/><stop offset="1" stop-color="#12345b"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8fc4ff" stroke-opacity=".08"/></pattern>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#68c9ff"/></marker>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#8fc4ff" stroke-opacity=".08"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#6dd0ff"/></marker>
   </defs>
-  <rect width="800" height="230" rx="14" fill="url(#bg)"/>
-  <rect width="800" height="230" rx="14" fill="url(#grid)"/>
-  <text x="28" y="34" fill="#eff6ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">System Design</text>
-  <text x="204" y="33" fill="#98c6f5" font-family="Arial,sans-serif" font-size="13">High-level architecture</text>
-  <g fill="none" stroke="#68c9ff" stroke-width="2" marker-end="url(#arrow)" stroke-linejoin="round">
-    <path d="M123 132H156"/>
-    <path d="M282 132H318"/>
-    <path d="M468 132H516V77H558"/>
-    <path d="M468 132H558"/>
-    <path d="M516 132V187H558"/>
-  </g>
-  <g fill="#102a48" stroke="#58aeef" stroke-width="1.5">
-    <rect x="26" y="108" width="97" height="48" rx="9"/>
-    <rect x="156" y="108" width="126" height="48" rx="9"/>
-    <rect x="318" y="102" width="150" height="60" rx="9"/>
-    <rect x="558" y="57" width="215" height="40" rx="8"/>
-    <rect x="558" y="112" width="215" height="40" rx="8"/>
-    <rect x="558" y="167" width="215" height="40" rx="8"/>
-  </g>
-  <g font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#e8f3ff" text-anchor="middle">
-    <text x="74" y="137">Client</text>
-    <text x="219" y="129">Load</text><text x="219" y="146">Balancer</text>
-    <text x="393" y="127">Backend</text><text x="393" y="146">Services</text>
-  </g>
-  <g font-family="Arial,sans-serif" font-size="15" fill="#e8f3ff">
-    <text x="574" y="82">Cache</text><text x="756" y="82" text-anchor="end" fill="#86d8ff">Redis</text>
-    <text x="574" y="137">Database</text><text x="756" y="137" text-anchor="end" fill="#86d8ff">MySQL</text>
-    <text x="574" y="192">Event stream</text><text x="756" y="192" text-anchor="end" fill="#86d8ff">Kafka</text>
+  <rect width="900" height="365" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="365" rx="16" fill="url(#grid)"/>
+  <g font-family="Arial,sans-serif">
+    <text x="25" y="35" fill="#f1f7ff" font-size="25" font-weight="700">Ride Booking System</text>
+    <text x="26" y="58" fill="#a9c8e9" font-size="14">High-level design  ·  Real-time driver dispatch</text>
+    <g fill="#8ab5df" font-size="11" font-weight="700" letter-spacing="1.5">
+      <text x="26" y="89">CLIENT VIEWS</text><text x="295" y="89">SERVICES</text><text x="655" y="74">DATA STORES</text>
+    </g>
+    <g fill="none" stroke="#6dd0ff" stroke-width="2" marker-end="url(#arrow)" stroke-linejoin="round">
+      <path d="M155 133H295"/>
+      <path d="M465 123H540V106H655"/>
+      <path d="M465 153H580V177H655"/>
+      <path d="M345 177V233"/>
+      <path d="M418 233V177"/>
+      <path d="M295 246H155"/>
+      <path d="M155 278H295"/>
+    </g>
+    <g stroke-width="1.5">
+      <g fill="#132c49" stroke="#5b9bd3">
+        <rect x="25" y="105" width="130" height="56" rx="9"/>
+        <rect x="25" y="233" width="130" height="56" rx="9"/>
+      </g>
+      <g fill="#133858" stroke="#6bc9ff">
+        <rect x="295" y="105" width="170" height="72" rx="10"/>
+        <rect x="295" y="233" width="170" height="66" rx="10"/>
+      </g>
+      <g fill="#102b45" stroke="#57a6d8">
+        <rect x="655" y="80" width="220" height="52" rx="9"/>
+        <rect x="655" y="151" width="220" height="52" rx="9"/>
+      </g>
+    </g>
+    <g fill="#eaf4ff" font-size="16" font-weight="700" text-anchor="middle">
+      <text x="90" y="129">Rider view</text><text x="90" y="257">Driver view</text>
+      <text x="380" y="130">Booking API</text><text x="380" y="259">Socket service</text>
+      <text x="765" y="102">Redis GEO</text><text x="765" y="173">MySQL</text>
+    </g>
+    <g fill="#a9c8e9" font-size="12" text-anchor="middle">
+      <text x="90" y="147">Ride Console</text><text x="90" y="275">Ride Console</text>
+      <text x="380" y="149">Spring Boot · REST</text><text x="380" y="278">STOMP / WebSocket</text>
+      <text x="765" y="119">Driver GPS locations</text><text x="765" y="190">Bookings and records</text>
+    </g>
+    <g fill="#8bd9ff" font-size="12">
+      <text x="225" y="124" text-anchor="middle">REST request</text>
+      <text x="594" y="98" text-anchor="middle">Nearby search</text>
+      <text x="618" y="168" text-anchor="middle">Persist</text>
+      <text x="335" y="204" text-anchor="end">gRPC notify</text>
+      <text x="428" y="219">gRPC accept</text>
+      <text x="225" y="237" text-anchor="middle">Ride notification</text>
+      <text x="225" y="294" text-anchor="middle">Acceptance</text>
+    </g>
+    <path d="M25 316H875" stroke="#42658a"/>
+    <text x="26" y="341" fill="#c8dff4" font-size="13">Request  →  Discover nearby drivers  →  Notify  →  Accept  →  Update booking status</text>
   </g>
 </svg>
