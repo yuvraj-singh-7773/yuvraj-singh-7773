@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-labelledby="title desc">
+  <title id="title">Backend engineering</title>
+  <desc id="desc">A stylized diagram of an API connected to services, data and events.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b172c"/><stop offset="1" stop-color="#12335a"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#80b8ff" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="800" height="180" rx="14" fill="url(#bg)"/>
+  <rect width="800" height="180" rx="14" fill="url(#grid)"/>
+  <text x="32" y="73" fill="#f0f6ff" font-family="Arial, sans-serif" font-size="30" font-weight="700">Backend Engineering</text>
+  <text x="33" y="105" fill="#9cc9ff" font-family="Arial, sans-serif" font-size="16">Java · APIs · Distributed Systems</text>
+  <g stroke="#60baff" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M466 90H507 M595 90H619V51H648 M619 90V129H648"/>
+  </g>
+  <g fill="#102b49" stroke="#55adff" stroke-width="1.5">
+    <rect x="408" y="70" width="58" height="40" rx="8"/>
+    <rect x="507" y="70" width="88" height="40" rx="8"/>
+    <rect x="648" y="33" width="104" height="36" rx="8"/>
+    <rect x="648" y="111" width="104" height="36" rx="8"/>
+  </g>
+  <g fill="#e2f1ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600">
+    <text x="437" y="95">API</text><text x="551" y="95">Services</text><text x="700" y="56">Data</text><text x="700" y="134">Events</text>
+  </g>
+</svg>
